@@ -1,0 +1,16 @@
+{
+  "name": "lab6-server",
+  "version": "1.0.0",
+  "description": "ЛР6: Node.js-сервер на Koa для сайту-резюме (варіант 7)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@koa/bodyparser": "^6.1.0",
+    "koa": "^3.3.0",
+    "koa-static": "^5.0.0"
+  },
+  "type": "module",
+  "private": true
+}

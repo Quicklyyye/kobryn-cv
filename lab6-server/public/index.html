@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Резюме Мирослава Кобрина, студента спеціальності «Кібербезпека та захист інформації»">
+  <meta name="author" content="Мирослав Кобрин">
+  <title>Мирослав Кобрин — резюме</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <!-- Зовнішні стилі: основна частина правил -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Скрипт виконується після розбору HTML (defer) -->
+  <script src="script.js" defer></script>
+  <!-- Внутрішні стилі: кілька дрібних правил -->
+  <style>
+    abbr[title] {
+      text-decoration: underline dotted;
+      cursor: help;
+    }
+
+    ::selection {
+      background: #bfdbfe;
+      color: #0f172a;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false">☾ Нічна тема</button>
+      <h1>Мирослав Кобрин</h1>
+      <p class="subtitle">Студент спеціальності «Кібербезпека та захист інформації»</p>
+      <nav class="site-nav" aria-label="Розділи резюме">
+        <ul>
+          <li><a href="#about">Про мене</a></li>
+          <li><a href="#education">Освіта</a></li>
+          <li><a href="#skills">Навички</a></li>
+          <li><a href="#projects">Навчальні проєкти</a></li>
+          <li><a href="#languages">Мови</a></li>
+          <li><a href="#contacts">Контакти</a></li>
+          <li><a href="#reviews">Відгуки</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="card">
+      <h2>Про мене</h2>
+      <p>
+        Навчаюся на заочній формі в Національному університеті
+        «Львівська політехніка», група <abbr title="Кібербезпека">КБ</abbr>-21з.
+        Цікавлюся захистом комп'ютерних мереж, безпекою вебзастосунків
+        і тим, як працюють сервіси в інтернеті.
+      </p>
+    </section>
+
+    <section id="education" class="card">
+      <h2>Освіта</h2>
+      <article>
+        <h3>
+          <a href="https://lpnu.ua" target="_blank" rel="noopener noreferrer">Національний університет «Львівська політехніка»</a>
+        </h3>
+        <p>Спеціальність F5 «Кібербезпека та захист інформації», заочна форма навчання.</p>
+        <h4>Дисципліни, які вивчаю зараз</h4>
+        <ul class="courses">
+          <li>Комп'ютерні мережі та їх захист</li>
+          <li>Бази даних та знань</li>
+          <li>Технології вебпрограмування</li>
+          <li>Теорія інформації та кодування</li>
+          <li>Іноземна мова за професійним спрямуванням</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="skills" class="card">
+      <h2>Навички</h2>
+      <dl class="skills">
+        <dt>Комп'ютерні мережі</dt>
+        <dd>Адресація IPv4 і поділ на підмережі, віртуальні мережі (VLAN), налаштування й захист Wi‑Fi (WPA2), моделювання в Cisco Packet Tracer.</dd>
+        <dt>Бази даних</dt>
+        <dd>Проєктування таблиць і зв'язків, SQL-запити в MySQL, вебінтерфейс до бази даних на PHP.</dd>
+        <dt>Вебтехнології</dt>
+        <dd>HTML, CSS, JavaScript, React.</dd>
+        <dt>Інструменти</dt>
+        <dd>Git, GitHub, робота в терміналі.</dd>
+      </dl>
+    </section>
+
+    <section id="projects" class="card">
+      <h2>Навчальні проєкти</h2>
+      <ol class="projects">
+        <li>
+          <strong>Довідкова система аеропорту.</strong>
+          Вебзастосунок на PHP і MySQL: табло рейсів, розклад, звіти, вхід для працівників.
+        </li>
+        <li>
+          <strong>Захищена Wi‑Fi мережа офісу.</strong>
+          Модель провідної та бездротової мережі в Cisco Packet Tracer із шифруванням WPA2.
+        </li>
+        <li>
+          <strong>Віртуальні мережі для робочих груп.</strong>
+          Налаштування VLAN на комутаторах і перевірка ізоляції груп.
+        </li>
+        <li>
+          <strong>Це резюме.</strong>
+          Навчальний сайт, який я розвиваю протягом курсу «Технології вебпрограмування».
+        </li>
+      </ol>
+    </section>
+
+    <section id="languages" class="card">
+      <h2>Мови</h2>
+      <ul class="plain">
+        <li>Українська — рідна.</li>
+        <li>Англійська — читаю технічну документацію.</li>
+      </ul>
+    </section>
+
+    <section id="contacts" class="card">
+      <h2>Контакти</h2>
+      <address>
+        Львів, Україна
+      </address>
+      <button type="button" id="feedback-open" class="btn">Написати мені</button>
+    </section>
+
+    <section id="reviews" class="card">
+      <h2>Відгуки</h2>
+      <p class="note">Навчальні дані: коментарі завантажуються з сервісу JSONPlaceholder (варіант 7).</p>
+      <p id="reviews-status" class="note" role="status">Завантаження відгуків…</p>
+      <div id="reviews-list" class="reviews"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <h2 class="storage-title">Дані з localStorage</h2>
+      <dl id="storage-info" class="storage-list"></dl>
+      <!-- Вбудований (inline) стиль -->
+      <p style="margin: 0; font-size: 0.9rem;">&copy; 2026 Мирослав Кобрин. Навчальний проєкт з дисципліни «Технології вебпрограмування».</p>
+    </div>
+  </footer>
+
+  <!-- Модальне вікно із формою зворотного зв'язку (з'являється через 1 хвилину) -->
+  <dialog id="feedback-dialog" class="dialog" aria-labelledby="feedback-title">
+    <!-- Форма надсилається на власний сервер (POST /api/contact).
+         novalidate: перевірку робить сервер, тому його відповіді 400 видно в DevTools -->
+    <form id="feedback-form" class="feedback-form" novalidate>
+      <h2 id="feedback-title">Зворотний зв'язок</h2>
+      <p class="note">Звернення зберігається на сервері сайту. Використовуйте лише вигадані дані.</p>
+      <label>
+        Ім'я
+        <input type="text" name="name" autocomplete="name" maxlength="100" required>
+      </label>
+      <label>
+        Email
+        <input type="email" name="email" autocomplete="email" maxlength="254" required>
+      </label>
+      <label>
+        Тема
+        <input type="text" name="subject" maxlength="150" required>
+      </label>
+      <label>
+        Номер телефону (необов'язково)
+        <input type="tel" name="phone" autocomplete="tel" maxlength="30" placeholder="+380 (XX) XXX-XX-XX">
+      </label>
+      <label>
+        Повідомлення
+        <textarea name="message" rows="4" maxlength="5000" required></textarea>
+      </label>
+      <p id="form-status" class="form-status" role="status" hidden></p>
+      <div class="dialog-actions">
+        <button type="button" id="feedback-close" class="btn btn-secondary">Закрити</button>
+        <button type="submit" class="btn">Надіслати</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
