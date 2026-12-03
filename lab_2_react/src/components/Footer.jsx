@@ -2,7 +2,7 @@ const year = new Date().getFullYear();
 
 function Footer({ name }) {
   return (
-    <footer>
+    <footer className="border-t border-slate-200 py-6 text-center text-sm text-slate-500">
       <p>
         &copy; {year} {name}. Навчальний проєкт з дисципліни «Технології вебпрограмування».
       </p>

@@ -1,16 +1,17 @@
+import Section from './Section';
+
 function Skills({ skills }) {
   return (
-    <section id="skills">
-      <h2>Навички</h2>
-      <dl>
+    <Section id="skills" title="Навички">
+      <dl className="space-y-4">
         {skills.map((skill) => (
-          <div key={skill.area}>
-            <dt>{skill.area}</dt>
-            <dd>{skill.details}</dd>
+          <div key={skill.area} className="border-l-4 border-sky-400 pl-3">
+            <dt className="font-semibold text-slate-900">{skill.area}</dt>
+            <dd className="mt-1 text-sm leading-relaxed text-slate-600">{skill.details}</dd>
           </div>
         ))}
       </dl>
-    </section>
+    </Section>
   );
 }
 
