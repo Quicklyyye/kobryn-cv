@@ -6,25 +6,42 @@
   <meta name="description" content="Резюме Мирослава Кобрина, студента спеціальності «Кібербезпека та захист інформації»">
   <meta name="author" content="Мирослав Кобрин">
   <title>Мирослав Кобрин — резюме</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <!-- Зовнішні стилі: основна частина правил -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Внутрішні стилі: кілька дрібних правил -->
+  <style>
+    abbr[title] {
+      text-decoration: underline dotted;
+      cursor: help;
+    }
+
+    ::selection {
+      background: #bfdbfe;
+      color: #0f172a;
+    }
+  </style>
 </head>
 <body>
-  <header>
-    <h1>Мирослав Кобрин</h1>
-    <p>Студент спеціальності «Кібербезпека та захист інформації»</p>
-    <nav>
-      <ul>
-        <li><a href="#about">Про мене</a></li>
-        <li><a href="#education">Освіта</a></li>
-        <li><a href="#skills">Навички</a></li>
-        <li><a href="#projects">Навчальні проєкти</a></li>
-        <li><a href="#languages">Мови</a></li>
-        <li><a href="#contacts">Контакти</a></li>
-      </ul>
-    </nav>
+  <header class="site-header">
+    <div class="inner">
+      <h1>Мирослав Кобрин</h1>
+      <p class="subtitle">Студент спеціальності «Кібербезпека та захист інформації»</p>
+      <nav class="site-nav" aria-label="Розділи резюме">
+        <ul>
+          <li><a href="#about">Про мене</a></li>
+          <li><a href="#education">Освіта</a></li>
+          <li><a href="#skills">Навички</a></li>
+          <li><a href="#projects">Навчальні проєкти</a></li>
+          <li><a href="#languages">Мови</a></li>
+          <li><a href="#contacts">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section id="about">
+    <section id="about" class="card">
       <h2>Про мене</h2>
       <p>
         Навчаюся на заочній формі в Національному університеті
@@ -34,7 +51,7 @@
       </p>
     </section>
 
-    <section id="education">
+    <section id="education" class="card">
       <h2>Освіта</h2>
       <article>
         <h3>
@@ -42,7 +59,7 @@
         </h3>
         <p>Спеціальність F5 «Кібербезпека та захист інформації», заочна форма навчання.</p>
         <h4>Дисципліни, які вивчаю зараз</h4>
-        <ul>
+        <ul class="courses">
           <li>Комп'ютерні мережі та їх захист</li>
           <li>Бази даних та знань</li>
           <li>Технології вебпрограмування</li>
@@ -52,9 +69,9 @@
       </article>
     </section>
 
-    <section id="skills">
+    <section id="skills" class="card">
       <h2>Навички</h2>
-      <dl>
+      <dl class="skills">
         <dt>Комп'ютерні мережі</dt>
         <dd>Адресація IPv4 і поділ на підмережі, віртуальні мережі (VLAN), налаштування й захист Wi‑Fi (WPA2), моделювання в Cisco Packet Tracer.</dd>
         <dt>Бази даних</dt>
@@ -66,9 +83,9 @@
       </dl>
     </section>
 
-    <section id="projects">
+    <section id="projects" class="card">
       <h2>Навчальні проєкти</h2>
-      <ol>
+      <ol class="projects">
         <li>
           <strong>Довідкова система аеропорту.</strong>
           Вебзастосунок на PHP і MySQL: табло рейсів, розклад, звіти, вхід для працівників.
@@ -88,15 +105,15 @@
       </ol>
     </section>
 
-    <section id="languages">
+    <section id="languages" class="card">
       <h2>Мови</h2>
-      <ul>
+      <ul class="plain">
         <li>Українська — рідна.</li>
         <li>Англійська — читаю технічну документацію.</li>
       </ul>
     </section>
 
-    <section id="contacts">
+    <section id="contacts" class="card">
       <h2>Контакти</h2>
       <address>
         Львів, Україна
@@ -104,8 +121,9 @@
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 Мирослав Кобрин. Навчальний проєкт з дисципліни «Технології вебпрограмування».</p>
+  <footer class="site-footer">
+    <!-- Вбудований (inline) стиль -->
+    <p style="margin: 0; font-size: 0.9rem;">&copy; 2026 Мирослав Кобрин. Навчальний проєкт з дисципліни «Технології вебпрограмування».</p>
   </footer>
 </body>
 </html>
