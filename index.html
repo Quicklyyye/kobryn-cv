@@ -9,6 +9,8 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <!-- Зовнішні стилі: основна частина правил -->
   <link rel="stylesheet" href="styles.css">
+  <!-- Скрипт виконується після розбору HTML (defer) -->
+  <script src="script.js" defer></script>
   <!-- Внутрішні стилі: кілька дрібних правил -->
   <style>
     abbr[title] {
@@ -25,6 +27,7 @@
 <body>
   <header class="site-header">
     <div class="inner">
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false">☾ Нічна тема</button>
       <h1>Мирослав Кобрин</h1>
       <p class="subtitle">Студент спеціальності «Кібербезпека та захист інформації»</p>
       <nav class="site-nav" aria-label="Розділи резюме">
@@ -35,6 +38,7 @@
           <li><a href="#projects">Навчальні проєкти</a></li>
           <li><a href="#languages">Мови</a></li>
           <li><a href="#contacts">Контакти</a></li>
+          <li><a href="#reviews">Відгуки</a></li>
         </ul>
       </nav>
     </div>
@@ -118,12 +122,53 @@
       <address>
         Львів, Україна
       </address>
+      <button type="button" id="feedback-open" class="btn">Написати мені</button>
+    </section>
+
+    <section id="reviews" class="card">
+      <h2>Відгуки</h2>
+      <p class="note">Навчальні дані: коментарі завантажуються з сервісу JSONPlaceholder (варіант 7).</p>
+      <p id="reviews-status" class="note" role="status">Завантаження відгуків…</p>
+      <div id="reviews-list" class="reviews"></div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <!-- Вбудований (inline) стиль -->
-    <p style="margin: 0; font-size: 0.9rem;">&copy; 2026 Мирослав Кобрин. Навчальний проєкт з дисципліни «Технології вебпрограмування».</p>
+    <div class="inner">
+      <h2 class="storage-title">Дані з localStorage</h2>
+      <dl id="storage-info" class="storage-list"></dl>
+      <!-- Вбудований (inline) стиль -->
+      <p style="margin: 0; font-size: 0.9rem;">&copy; 2026 Мирослав Кобрин. Навчальний проєкт з дисципліни «Технології вебпрограмування».</p>
+    </div>
   </footer>
+
+  <!-- Модальне вікно із формою зворотного зв'язку (з'являється через 1 хвилину) -->
+  <dialog id="feedback-dialog" class="dialog" aria-labelledby="feedback-title">
+    <form class="feedback-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <h2 id="feedback-title">Зворотний зв'язок</h2>
+      <p class="note">Залиште повідомлення, і я відповім на вашу пошту.</p>
+      <input type="hidden" name="_subject" value="Повідомлення з сайту-резюме">
+      <label>
+        Ім'я
+        <input type="text" name="name" autocomplete="name" required>
+      </label>
+      <label>
+        Email
+        <input type="email" name="email" autocomplete="email" required>
+      </label>
+      <label>
+        Номер телефону
+        <input type="tel" name="phone" autocomplete="tel" placeholder="+380 XX XXX XX XX" pattern="[0-9+()\- ]{7,20}">
+      </label>
+      <label>
+        Повідомлення
+        <textarea name="message" rows="4" required></textarea>
+      </label>
+      <div class="dialog-actions">
+        <button type="button" id="feedback-close" class="btn btn-secondary">Закрити</button>
+        <button type="submit" class="btn">Надіслати</button>
+      </div>
+    </form>
+  </dialog>
 </body>
 </html>
